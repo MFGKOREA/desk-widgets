@@ -1,12 +1,12 @@
 {
-  "version": "1.21.3",
-  "file": "DeskWidgets-1.21.3-app.zip",
-  "sha256": "7f4b619434c1b1781dae355b102919da48d61084f8af463cce6c510a01e7a95b",
+  "version": "1.22.0",
+  "file": "DeskWidgets-1.22.0-app.zip",
+  "sha256": "69822f24d545a22caea575bc54f38d2ee4b330cdd1a8da1fea8adc9ab0906f87",
   "electron": "manual-install",
   "electronV2": "44.9.0",
-  "asar": "DeskWidgets-1.21.3.asar",
-  "asarSha256": "96a1ae954e4f6a5a50f44dc7ce3f48c5f2bd0e9a97e2fadbc88a26d5a54b8456",
-  "asarSize": 2679791,
-  "full": "DeskWidgets-1.21.3-win64.zip",
-  "notes": "Widgets return to today after 5 minutes idle on another date (date shown in amber); phone page drops the plan label and shows missing/needs-request counts"
+  "asar": "DeskWidgets-1.22.0.asar",
+  "asarSha256": "c1a4d1891a3e2318ad5eb8b6c04d1ba6e1b3f4adc341fa29c16b27e2e1c3f8f6",
+  "asarSize": 2662175,
+  "full": "DeskWidgets-1.22.0-win64.zip",
+  "notes": "Faster, lighter reading: work schedule and waiting count are read without opening hidden site windows (PLJEC screens 9 -> 0 per 20 min in test); early-leave check fix for plans with only an end time"
 }
