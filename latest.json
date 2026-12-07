@@ -1,12 +1,12 @@
 {
-  "version": "1.22.0",
-  "file": "DeskWidgets-1.22.0-app.zip",
-  "sha256": "69822f24d545a22caea575bc54f38d2ee4b330cdd1a8da1fea8adc9ab0906f87",
+  "version": "1.22.1",
+  "file": "DeskWidgets-1.22.1-app.zip",
+  "sha256": "a3300faaf89947f699c7246b53644003b839d7df92cedd0c3c6597c1e00edb36",
   "electron": "manual-install",
   "electronV2": "44.9.0",
-  "asar": "DeskWidgets-1.22.0.asar",
-  "asarSha256": "c1a4d1891a3e2318ad5eb8b6c04d1ba6e1b3f4adc341fa29c16b27e2e1c3f8f6",
-  "asarSize": 2662175,
-  "full": "DeskWidgets-1.22.0-win64.zip",
-  "notes": "Faster, lighter reading: work schedule and waiting count are read without opening hidden site windows (PLJEC screens 9 -> 0 per 20 min in test); early-leave check fix for plans with only an end time"
+  "asar": "DeskWidgets-1.22.1.asar",
+  "asarSha256": "0360e020ce012de93979c874c242fd908439df75dfac55f3abf92491a36bd1f4",
+  "asarSize": 2670206,
+  "full": "DeskWidgets-1.22.1-win64.zip",
+  "notes": "Privacy and safety fixes: reservation pages no longer kept in browser disk cache; never clicks approve/save buttons when finding menus; failed updates not re-downloaded; rejected requests labeled correctly; phone setup keeps input on wrong key"
 }
